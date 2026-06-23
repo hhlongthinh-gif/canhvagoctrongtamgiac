@@ -1,0 +1,6 @@
+{
+  "name": "Bộ Thiết Kế & Mô Phỏng Tam Giác",
+  "description": "Ứng dụng chuyên nghiệp giúp tạo, tính toán và mô phỏng trực quan các loại tam giác thông qua góc và cạnh, hỗ trợ vẽ đường cao, trung tuyến, phân giác, đường tròn ngoại tiếp, nội tiếp và đường Euler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
